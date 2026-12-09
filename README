@@ -1,0 +1,38 @@
+# The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval. This deposit contains 30 participant(s); 31 EEG recording(s); task(s): tag1, tag11, tag12, tag2. Source record: https://zenodo.org/doi/10.5281/zenodo.13384667.
+The provided behavioral and EEG data belongs to the publication entitled: "Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval" published in the journal Scientific Reports (article DOI: 10.1038/s41598-024-71691-x). Abstract Goal-directed memory reactivation involves retrieving the most relevant information for the current behavioral goal. Previous research has linked this process to activations in the fronto-parietal network, but the underlying neurocognitive mechanism remains poorly understood. The current electroencephalogram (EEG) study explores attentional selection as a possible mechanism supporting goal-directed retrieval. We designed a long-term memory experiment containing three phases. First, participants learned associations between objects and two screen locations. In a following phase, we changed the relevance of some locations (selective cue condition) to simulate goal-directed retrieval. We also introduced a control condition, in which the original associations remained unchanged (neutral cue condition). Behavior performance measured during the final retrieval phase revealed faster and more confident responses in the selective vs. neutral condition
+
+This BIDS dataset contains 31 recordings (31 BrainVision) from 30 subject labels, 60.5 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Sabo, Melinda, Wascher, Edmund, Schneider, Daniel. "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval". https://zenodo.org/doi/10.5281/zenodo.13384667. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval, https://doi.org/10.5281/zenodo.13384668 (CC-BY-4.0), retrieved 2026-12-07.
+Associated publication: https://doi.org/10.1038/s41598-024-71691-x
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 30 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 2 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+
+## Licence and ethics status (2026-12-07)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the Declaration of Helsinki and was authorized by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors (Dortmund, Germany).
+
+## At a glance
+
+- 30 participant(s); 31 EEG recording(s); task(s): tag1, tag11, tag12, tag2; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

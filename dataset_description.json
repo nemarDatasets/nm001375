@@ -1,0 +1,26 @@
+{
+  "Name": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Sabo, Melinda",
+    "Wascher, Edmund",
+    "Schneider, Daniel"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.13384668",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.13384667"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-024-71691-x",
+    "https://zenodo.org/doi/10.5281/zenodo.13384667"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki and was authorized by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors (Dortmund, Germany)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
