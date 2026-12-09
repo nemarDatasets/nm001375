@@ -1,0 +1,109 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sabo, Melinda": {
+      "orcid": "0000-0001-8585-7115",
+      "affiliations": [
+        {
+          "name": "Leibniz Research Centre for Working Environment and Human Factors",
+          "identifier": "https://ror.org/05cj29x94",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Wascher, Edmund": {
+      "orcid": "0000-0003-3616-9767",
+      "affiliations": [
+        {
+          "name": "Leibniz Research Centre for Working Environment and Human Factors",
+          "identifier": "https://ror.org/05cj29x94",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Schneider, Daniel": {
+      "orcid": "0000-0002-2867-2613",
+      "affiliations": [
+        {
+          "name": "Leibniz Research Centre for Working Environment and Human Factors",
+          "identifier": "https://ror.org/05cj29x94",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13384668",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-024-71691-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001375",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001375",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.13384667",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "55.20 GB (64 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains behavioral and EEG recordings from 30 participants performing a long-term memory experiment on goal-directed memory retrieval. Participants learned object-location associations, then the relevance of some locations was changed (selective cue) while others stayed unchanged (neutral cue), in order to test attentional selection as a mechanism of goal-directed retrieval. The data are a BIDS conversion of the Zenodo release accompanying the Scientific Reports publication.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz in BrainVision format. The experiment had three phases: learning of object-location associations, a phase changing location relevance (selective vs. neutral cue), and a final retrieval phase.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Memory"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "goal-directed retrieval"
+    },
+    {
+      "term": "long-term memory"
+    },
+    {
+      "term": "attentional selection"
+    }
+  ],
+  "source_hash": "c91968a5705745c0fb6a502899692e6bca9e1c845fc67467f7e73df6203a4c80"
+}
