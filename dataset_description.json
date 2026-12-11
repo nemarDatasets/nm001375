@@ -2,7 +2,7 @@
   "Name": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "License": "CC-BY-4.0",
+  "License": "CC-BY-SA-4.0",
   "Authors": [
     "Sabo, Melinda",
     "Wascher, Edmund",
@@ -11,16 +11,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.13384668",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.13384667"
+      "URL": "https://zenodo.org/records/13384668",
+      "Version": "2024-09-09"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41598-024-71691-x",
-    "https://zenodo.org/doi/10.5281/zenodo.13384667"
+    "https://zenodo.org/records/13384668"
   ],
   "EthicsApprovals": [
     "The study was conducted in accordance with the Declaration of Helsinki and was authorized by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors (Dortmund, Germany)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the upstream dataset release (Sabo, Wascher, & Schneider, 2024, Zenodo, https://doi.org/10.5281/zenodo.13384668) and the associated publication in Scientific Reports (https://doi.org/10.1038/s41598-024-71691-x)."
 }

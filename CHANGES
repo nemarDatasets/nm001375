@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Updated License to CC-BY-SA-4.0 to match DataCite rights on versioned Zenodo record 10.5281/zenodo.13384668.
+  - Pinned SourceDatasets Version (2024-09-09) and replaced concept-DOI URLs (13384667) with exact version record 13384668.
+  - Reconciled EEG sidecars with paper methods (Bittium Biosignals NeurOne Tesla, FCz reference, AFz ground, 64 EEG + 4 response-key MISC channels).
+  - Added .gitattributes keeping metadata and HTML files in regular Git.
+
 1.0.1 2026-12-07
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +14,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-07
-  - NEMAR BIDS conversion of The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval (DOI 10.5281/zenodo.13384668): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval (DOI 10.5281/zenodo.13384668): initial BIDS conversion from upstream release.

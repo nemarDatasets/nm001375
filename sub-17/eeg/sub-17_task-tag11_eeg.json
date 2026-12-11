@@ -1,18 +1,19 @@
 {
   "TaskName": "tag11",
-  "Manufacturer": "Brain Products",
+  "Manufacturer": "Bittium Biosignals",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 4894.681,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
+  "EEGReference": "FCz",
+  "EEGGround": "AFz",
   "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 68,
+  "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "NeurOne Tesla"
 }
