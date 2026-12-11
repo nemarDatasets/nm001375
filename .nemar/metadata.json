@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
+  "description": "Raw continuous scalp EEG recordings from 30 healthy adults performing a three-phase episodic long-term memory retrieval task. The study investigates how attention selects information during goal-directed memory retrieval. The BIDS dataset contains 31 BrainVision recordings (64 EEG channels plus 4 response-key channels) converted from the original Zenodo deposit, together with a quality-control summary.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 64-channel passive Ag/AgCl cap (extended 10-20 montage) and a NeurOne Tesla AC amplifier. The online low-pass filter was 250 Hz, with FCz as online reference and AFz as ground. Four auxiliary channels recorded response keys. Participants completed counterbalanced versions of a three-phase episodic long-term memory retrieval task. No offline filtering, resampling, or re-referencing was applied during BIDS packaging.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Sabo, Melinda": {
       "orcid": "0000-0001-8585-7115",
@@ -33,6 +38,23 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "memory retrieval"
+    },
+    {
+      "term": "goal-directed behavior"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.13384668",
@@ -53,21 +75,13 @@
       "identifier": "https://nemar.org/dataset/nm001375",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.13384667",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "55.20 GB (64 files)"
   ],
@@ -81,29 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains behavioral and EEG recordings from 30 participants performing a long-term memory experiment on goal-directed memory retrieval. Participants learned object-location associations, then the relevance of some locations was changed (selective cue) while others stayed unchanged (neutral cue), in order to test attentional selection as a mechanism of goal-directed retrieval. The data are a BIDS conversion of the Zenodo release accompanying the Scientific Reports publication.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz in BrainVision format. The experiment had three phases: learning of object-location associations, a phase changing location relevance (selective vs. neutral cue), and a final retrieval phase.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Memory"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "goal-directed retrieval"
-    },
-    {
-      "term": "long-term memory"
-    },
-    {
-      "term": "attentional selection"
-    }
-  ],
-  "source_hash": "c91968a5705745c0fb6a502899692e6bca9e1c845fc67467f7e73df6203a4c80"
+  "source_hash": "3d1f54a69cca1ae9fd871946ac7f47af243b5f78e3925db03ff88ff2a626960f"
 }
