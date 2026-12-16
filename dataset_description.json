@@ -23,5 +23,6 @@
     "The study was conducted in accordance with the Declaration of Helsinki and was authorized by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors (Dortmund, Germany)."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the upstream dataset release (Sabo, Wascher, & Schneider, 2024, Zenodo, https://doi.org/10.5281/zenodo.13384668) and the associated publication in Scientific Reports (https://doi.org/10.1038/s41598-024-71691-x)."
+  "HowToAcknowledge": "Please cite the upstream dataset release (Sabo, Wascher, & Schneider, 2024, Zenodo, https://doi.org/10.5281/zenodo.13384668) and the associated publication in Scientific Reports (https://doi.org/10.1038/s41598-024-71691-x).",
+  "DatasetDOI": "10.82901/nemar.nm001375"
 }
