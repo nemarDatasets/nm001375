@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Neural Basis of Attentional Selection in Goal-Directed Memory Retrieval",
-  "description": "Raw continuous scalp EEG recordings from 30 healthy adults performing a three-phase episodic long-term memory retrieval task. The study investigates how attention selects information during goal-directed memory retrieval. The BIDS dataset contains 31 BrainVision recordings (64 EEG channels plus 4 response-key channels) converted from the original Zenodo deposit, together with a quality-control summary.",
-  "methods_description": "EEG was recorded at 1000 Hz with a 64-channel passive Ag/AgCl cap (extended 10-20 montage) and a NeurOne Tesla AC amplifier. The online low-pass filter was 250 Hz, with FCz as online reference and AFz as ground. Four auxiliary channels recorded response keys. Participants completed counterbalanced versions of a three-phase episodic long-term memory retrieval task. No offline filtering, resampling, or re-referencing was applied during BIDS packaging.",
+  "description": "Raw continuous scalp EEG recordings from 30 healthy adults performing a three-phase episodic long-term memory retrieval task. The study investigates the neural basis of attentional selection during goal-directed memory retrieval. Data were recorded with a 64-channel cap and are organized in BIDS format with events derived from BrainVision markers and a QC summary derivative.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 64-channel passive Ag/AgCl cap (extended 10-20 montage) and a NeurOne Tesla AC amplifier, online low-pass filtered at 250 Hz, with FCz as online reference and AFz as ground. Four auxiliary response-key channels were also recorded. Participants completed counterbalanced versions of an episodic long-term memory retrieval task. No offline filtering, resampling, or re-referencing was applied during BIDS packaging.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,16 +43,23 @@
       "term": "EEG"
     },
     {
-      "term": "attention"
-    },
-    {
       "term": "episodic memory"
     },
     {
       "term": "memory retrieval"
     },
     {
-      "term": "goal-directed behavior"
+      "term": "attentional selection"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -95,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3d1f54a69cca1ae9fd871946ac7f47af243b5f78e3925db03ff88ff2a626960f"
+  "source_hash": "be7a39d42d9513aaa9477948650fc8f38efe21ae59be67165f23640ba7088c81"
 }
